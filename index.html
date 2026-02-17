@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Word to PDF Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.9.0/mammoth.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Word-to-PDF Converter </h1>
+        <input type="file" id="file-input" accept=".docx">
+        <button id="convert-btn" disabled>Convert to PDF</button>
+        <button id="download-btn" disabled>Download PDF</button>
+        <div id="output-container">
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
